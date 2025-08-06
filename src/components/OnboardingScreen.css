@@ -1,0 +1,328 @@
+.onboarding-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ffa500 100%);
+}
+
+/* Header Styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #ff4757 0%, #ff6348 50%, #ffa502 100%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar-container {
+  position: relative;
+  width: 100px;
+  height: 80px;
+  background: url('../../public/images/avatar-tech.png') center/120px 80px no-repeat;
+  /* border:solid 5px rgb(5, 5, 5); */
+}
+
+/* .avatar {
+  width: 60px;
+  height: 60px;
+  
+  background: url('../../public/images/avatar-tech.png') no-repeat center;
+  background-size: cover;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-face {
+  width: 40px;
+  height: 40px;
+
+  background: url('../../public/images/avatar-tech.png') no-repeat center;
+  background-size: cover;
+  border-radius: 50%;
+  position: relative;
+}
+
+.avatar-face::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 10px;
+  width: 20px;
+  height: 20px;
+ 
+  background: url('../../public/images/avatar-tech.png') no-repeat center;
+  background-size: cover;
+  border-radius: 50%;
+  box-shadow: 14px 0 0 #333;
+}
+
+.avatar-face::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  
+   background: url('../../public/images/avatar-tech.png') no-repeat center;
+  background-size: cover;
+  border-radius: 0 0 12px 12px;
+} */
+
+/* .avatar-chip {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 20px;
+  height: 15px;
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+  border-radius: 3px;
+  border: 2px solid #fff;
+} */
+
+.start-text {
+  font-size: 48px;
+  font-weight: 900;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: -1px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.digital-onboarding {
+  font-size: 24px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.fingerprint-icon {
+  width: 80px;
+  height: 80px;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fingerprint-svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Main Content Styles */
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.main-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(255, 107, 107, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 165, 0, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.content-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  /* margin-right: 5%; */
+  /* border:solid 2px rgb(68, 0, 255); */
+}
+
+.welcome-text {
+  font-size: 48px;
+  font-weight: 400;
+  color: #ff4757;
+  margin-bottom: 40px;
+  line-height: 1.2;
+  /* border:solid 2px rgb(0, 255, 106); */
+}
+
+.brand-name {
+  font-weight: 700;
+  color: #ff4757;
+  text-shadow: 1px 1px 2px rgba(255, 71, 87, 0.2);
+  
+}
+
+.begin-button {
+ 
+  background: linear-gradient(135deg, #ff4757 0%, #8e44ad 100%);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(255, 71, 87, 0.3);
+  text-transform: none;
+  letter-spacing: 0.5px;
+}
+
+.begin-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(255, 71, 87, 0.4);
+  background: linear-gradient(135deg, #ff3742 0%, #7d3c98 100%);
+}
+
+.begin-button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 20px rgba(255, 71, 87, 0.3);
+}
+
+.content-right {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  z-index: 1;
+  /* border: solid 2px red; */
+}
+
+.vr-person-image {
+  width: 500px;
+  height: 100%;
+  position: relative;
+  /* background: linear-gradient(135deg, rgba(0, 210, 255, 0.1) 0%, rgba(142, 68, 173, 0.1) 100%); */
+   background: url('../../public/images/sile-br1.png') center/contain no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* border: solid 2px rgb(8, 22, 148); */
+}
+
+.vr-person-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: url('../../public/images/sile-br1.png') center/contain no-repeat;
+  opacity: 0.6;
+}
+
+.vr-person-image::after {
+  content: '';
+  position: absolute;
+  top: 20%;
+  right: 10%;
+  width: 300px;
+  height: 400px;
+  background: linear-gradient(135deg, rgba(255, 71, 87, 0.1) 0%, rgba(142, 68, 173, 0.2) 100%);
+  border-radius: 50% 50% 30% 30%;
+  filter: blur(20px);
+  z-index: -1;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .main-content {
+    padding: 40px 20px;
+  }
+  
+  .content-center {
+    max-width: 600px;
+  }
+  
+  .content-right {
+    width: 40%;
+  }
+  
+  .vr-person-image {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .start-text {
+    font-size: 36px;
+  }
+  
+  .digital-onboarding {
+    font-size: 18px;
+  }
+  
+  .main-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .content-center {
+    margin-bottom: 40px;
+  }
+  
+  .content-right {
+    position: relative;
+    width: 100%;
+    height: 300px;
+  }
+  
+  .welcome-text {
+    font-size: 32px;
+  }
+  
+  .begin-button {
+    padding: 15px 30px;
+    font-size: 18px;
+  }
+  
+  .vr-person-image {
+    width: 300px;
+    height: 250px;
+  }
+}
